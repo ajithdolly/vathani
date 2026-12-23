@@ -1,0 +1,64 @@
+.section-heading {
+  margin-bottom: 3rem;
+}
+
+.section-heading--center { text-align: center; }
+.section-heading--left { text-align: left; }
+.section-heading--right { text-align: right; }
+
+.section-heading__eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-green-lime);
+  margin-bottom: 0.75rem;
+  position: relative;
+  padding: 0 1.5rem;
+}
+
+.section-heading__eyebrow::before,
+.section-heading__eyebrow::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 1rem;
+  height: 1px;
+  background: var(--color-green-lime);
+}
+
+.section-heading__eyebrow::before { right: 0; }
+.section-heading__eyebrow::after { left: 0; }
+
+.section-heading--left .section-heading__eyebrow::before,
+.section-heading--left .section-heading__eyebrow::after {
+  display: none;
+}
+
+.section-heading__title {
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+  font-weight: 600;
+  color: var(--color-green-dark);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.section-heading--light .section-heading__title {
+  color: white;
+}
+
+.section-heading__subtitle {
+  font-size: 1rem;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  max-width: 560px;
+}
+
+.section-heading--center .section-heading__subtitle {
+  margin: 0 auto;
+}
+
+.section-heading--light .section-heading__subtitle {
+  color: rgba(255, 255, 255, 0.75);
+}

@@ -1,0 +1,219 @@
+.product-details__breadcrumb {
+  background: var(--color-green-dark);
+  padding: 5.5rem 0 1.25rem;
+}
+
+.product-details__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.72);
+  transition: color var(--transition-fast);
+  text-decoration: none;
+}
+
+.product-details__back:hover {
+  color: white;
+}
+
+.product-details__main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  padding: 3rem 0 5rem;
+  align-items: start;
+}
+
+/* Image */
+.product-details__image-wrap {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+}
+
+.product-details__image {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: block;
+}
+
+.product-details__badge {
+  position: absolute;
+  top: 1.25rem;
+  left: 1.25rem;
+  background: var(--color-green-dark);
+  color: white;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-full);
+}
+
+/* Info col */
+.product-details__malayalam {
+  display: block;
+  font-size: 1rem;
+  color: var(--color-green-lime);
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+
+.product-details__name {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  color: var(--color-green-dark);
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  line-height: 1.1;
+}
+
+.product-details__desc {
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+/* Sections */
+.product-details__section {
+  margin-bottom: 1.75rem;
+}
+
+.product-details__section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-bottom: 0.9rem;
+  font-family: var(--font-body);
+}
+
+.product-details__section-title svg {
+  color: var(--color-green-lime);
+}
+
+/* Weights */
+.product-details__weights {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.product-details__weight {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-green-dark);
+  background: var(--color-cream);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: 0.4rem 1.2rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.product-details__weight:hover {
+  border-color: var(--color-green-dark);
+  background: var(--color-green-dark);
+  color: white;
+}
+
+/* Benefits */
+.product-details__benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.product-details__benefits li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.product-details__benefits li svg {
+  color: var(--color-green-lime);
+  flex-shrink: 0;
+}
+
+/* Meta grid */
+.product-details__meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.product-details__meta-card {
+  background: var(--color-cream);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.product-details__meta-card svg {
+  color: var(--color-green-lime);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.product-details__meta-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-bottom: 0.3rem;
+}
+
+.product-details__meta-val {
+  font-size: 0.82rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+/* Actions */
+.product-details__actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Related */
+.product-details__related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+@media (max-width: 900px) {
+  .product-details__main {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .product-details__related-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .product-details__meta-grid {
+    grid-template-columns: 1fr;
+  }
+  .product-details__related-grid {
+    grid-template-columns: 1fr;
+  }
+}
